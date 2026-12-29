@@ -24,8 +24,8 @@ class SiteNavBar extends StatelessWidget {
   static const _items = <_NavSpec>[
     _NavSpec(NavDestination.home, 'Home', Icons.home_outlined),
     _NavSpec(NavDestination.water, 'Water', Icons.water_drop_outlined),
-    _NavSpec(NavDestination.leaf, 'Leaf', Icons.eco_outlined),
     _NavSpec(NavDestination.about, 'About', Icons.info_outline_rounded),
+    _NavSpec(NavDestination.leaf, 'Leaf', Icons.eco_outlined),
   ];
 
   @override
